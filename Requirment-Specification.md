@@ -1,15 +1,15 @@
 # Requirement Specification
 ## Functional Requirements:
-* FR 01: The system shall allow registered students to access course materials.
-* FR 02: The system shall allow students to view course materials in browser-viewable formats.
-* FR 03: The system shall allow lecturers to upload lecture notes for different courses.
-* FR 04: The system shall allow lectures to add announcements for different classes.
-* FR 05: The system shall allow lecturers to add polls for students to support their engagement.
-* FR 06: The system shall allow students to submit their assignments and receive grades and feedback
+* FR 01: The system shall allow students to register for Moodle using their email and password.
+* FR 02: The system shall allow students to view course materials  in browser-viewable formats
+* FR 03: The system shall allow lecturers to upload lecture notes for different courses
+* FR 04: The system shall allow lecturers to add announcements for different classes
+* FR 05: The system shall allow lecturers to check AI similarity in students' submissions.
+* FR 06: The system shall allow students to submit their assignments.
 * FR 07: The system also sends email notifications to students when announcements are made.
-* FR 08: The system shall provide 3 languages of support (Arabic, English, and Malay).
-* FR 09: The system shall enable students to view their grades.
-* FR 10: The system shall allow students to contact their fellow students and lecturers directly through the messaging portal in Moodle. 
+* FR 08: The system shall enable students to view their received grades on the submitted assignment.
+* FR 9: The system shall allow students to contact their fellow students and lecturers directly through the messaging portal in Moodle. 
+* FR 10: The system shall allow admins to view a summary of  AIU Moodle usage details
 ## Non-Functional Requirements:
 * NFR 01: The system should be available at all times.
 * NFR 02: The system shall be able to serve  >5000 students at the same time
