@@ -17,5 +17,5 @@
 * NFR 04: The system shall be secure.
 * NFR05: The system should be robust and recover quickly from failure. 
 ## Constraints
-## CR 01: The system must be developed within 2 months.
-## CR 02: The system must be developed using a MoodleCloud site.
+* CR 01: The system must be developed within 3 months.
+* CR 02: The system must be developed using the MoodleCloud site.
